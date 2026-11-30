@@ -1,3 +1,5 @@
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20my%20mods-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/pogkai)
+
 # Soy's Grand Landmarks
 
 A planned Kerbal Space Program 1 mod adding dramatic natural landmarks to Kerbin: big canyons, ravines, mountain massifs, natural arches, and rock bridges.
