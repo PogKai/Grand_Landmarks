@@ -128,6 +128,8 @@ The source code is gone. I searched all drives and the Recycle Bins, and the onl
 - **`Desktop\_sgl_uninstalled\KSP_Secondary` (1.5 GB):** the same mod build, with fewer captures.
 - **Old session transcripts in `~/.claude/projects/` (about 1.1 GB).** They hold full reads and many edits of the old source. Most files were last changed by shell scripts after their last full read, so a rebuild from them would be partial and would need checking.
 
+Backup: both build folders were copied to `D:\GrandLandmarks-archive\` on 2026-12-15, into `ksp_testing-build-2026-11-02` (8602 files, 8.8 GB) and `KSP_Secondary-build-2026-11-02` (2980 files, 1.5 GB). Robocopy reported 0 failures.
+
 ## Suggested restart order
 
 1. Set up the repo, a Python environment and the configurable install path. Write a gated build script that stops on any failed stage before deploy.
